@@ -5,7 +5,7 @@
 ## 시작하기
 
 1. [가장 새 버전](../../releases/latest)에서 `Jeawonai-Setup-….exe`를 받아 실행해요. 서명 인증서가 없어서 Windows가 '알 수 없는 게시자' 경고를 띄워요.
-2. AI API 키(또는 학교 공용 서버 접속 코드)를 넣고 **연결**을 눌러요. Claude, Gemini, ChatGPT, DeepSeek, Grok, Mistral, Solar, OpenRouter, Ollama, 학교 공용 서버를 쓸 수 있어요. 키가 없으면 화면에서 만드는 방법을 알려 줘요.
+2. AI API 키(또는 재원API 접속 코드)를 넣고 **연결**을 눌러요. Claude, Gemini, ChatGPT, DeepSeek, Grok, Mistral, Solar, OpenRouter, Ollama, 재원API를 쓸 수 있어요. 키가 없으면 화면에서 만드는 방법을 알려 줘요.
 3. **할 일 정리하기**를 눌러요. 쿨메신저는 저절로 찾고, 노션과 구글 캘린더는 원할 때 더해요.
 
 다른 메신저를 쓰면 받은 글을 복사해 붙여넣으세요. 할 일만 뽑아 줘요. 새 버전이 나오면 프로그램이 알려 줘요.
